@@ -4,12 +4,12 @@
 
 Click [here]() to view the index.
 
-** Notes: **
+**Notes:**
 * All the information here refers to the `development` branch.
 
 ## Español
 
 Pulsa [aquí]() para ver el índice.
 
-** Notes: **
+**Notes:**
 * Toda la información aquí escrita se refiere a la rama `development`.
