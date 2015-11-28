@@ -1,5 +1,11 @@
 # One Piece Text Game Documentation
 
+## Important
+
+Wiki deprecated use the `docs` folder in the project.
+
+Por favor usen solo carpeta `docs` en el proyecto.
+
 ## English
 
 Click [here]() to view the index.
